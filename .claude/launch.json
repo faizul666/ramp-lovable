@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "day-01-react-foundations",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "day-01-react-foundations", "run", "dev"],
+      "port": 5173
+    }
+  ]
+}
